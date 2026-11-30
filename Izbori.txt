@@ -1,0 +1,13 @@
+Bluetooth music player sa LED displayem
+
+Potrebni su ESP32 pločica, audio nastavak, okvir za music player, zvučnik i OLED display. 
+Mobitel se bluetoothom spaja na music player preko kojeg se zatim može pustiti muzika na zvučnik. 
+Također će pokazivati naziv pjesme, ime izvođača, naziv albuma i duljinu pjesme s trenutnim vremenom pjesme.
+
+
+Sustav za zaključavanje vrata pomoću otiska prsta
+
+Potrbni su ESP32 pločica, senzor za otisak prsta, sustav za zaključavanje vrata. 
+Dodirivanjem senzora sustav očitava otisak prsta te ga zatim uspoređuje sa bazom podataka otisaka prstiju da vidi podudara li se sa nekim od ranije unesenih otisaka. 
+U slučaju da se otisci podudaraju, na OLED displayu će se prikazati poruka poput "access granted", te će se zatim otključati brava. 
+Ako se otisak ne podudara sa nijednim otiskom u bazi podataka, brava se neće otključati, a na displayu će se pojaviti poruka koja govori korisniku da mu je ulaz zabranjen.

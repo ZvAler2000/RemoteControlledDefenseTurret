@@ -1,0 +1,32 @@
+Projekt
+
+3d printanje - odrediti modele za printanje
+arduino ide - naučiti koristiti esp32 cam module
+sustav za pucanje - definirati
+aplikacija - definirati sto ce raditi (preko racunala - web)
+napajanje - pitati profesora (preko struje* / preko računala)
+
+aplikacija:
+
+preko interneta pristupiti kameri
+ekran prikazuje sliku sa kamere i ciljnik
+spacebar za pucanje (moze se drzati)
+strlice za micanje turreta
+potional - gumb koji ce protesti magazin (ako je portrebno)
+
+
+turret:
+
+kupola - funkcionira tako da dva diska svojim okretima ispucavaju kuglice koje se ubacuju u cijev pomocu magazina i gravitacije, sadrzi esp32 cam
+kuciste - sadrzi esp32 i servo motor za rotaciju oko osi
+vrat - sadrzi servo motor za podizanje i spustanje kupole
+napajanje - moramo jos odlucit
+diskovi za ispucavanje - kupiti
+vrat printati
+kuciste - napraviti
+esp32 cam - mogucnost ukljucivanja flasha (bolje ne)
+
+pitati profesora za esp32 (cam) i servo motor
+pitati plandera za pomoc
+
+link za esp32 cam module: https://www.youtube.com/watch?v=Sb08leLWOgA
